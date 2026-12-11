@@ -1,11 +1,15 @@
 ---
 name: scouting-solutions
-description: "Use before writing implementation code and before finalising architecture. DO trigger when: the user asks to implement, add, build, integrate, automate or set up anything; when designing or architecting a system; when choosing between tools, libraries, services or approaches; when a task sounds like days of work. Finds and compares existing agent skills, MCP servers, frameworks, repos, packages, paid APIs or any other type of software across GitHub, the web, Reddit and X. Do NOT trigger for: debugging existing code and small edits"
+description: "Use before selecting or materially changing architecture, tools, libraries, services, protocols, or build-vs-buy decisions. Do not trigger for implementation within an already documented architecture, routine integration using the selected stack, debugging, testing, refactoring, or UI changes. A request containing “build,” “add,” or “implement” is not by itself sufficient reason to scout."
 ---
 
 # Scouting Solutions
 
 Before building something, check whether it exists — and whether what exists is actually among the best options for this particular need, not just something that could work.
+
+## Before scouting
+
+Before scouting, inspect the project’s existing decisions. If the task can be completed using the documented stack without adding or replacing an external dependency, runtime, storage system, protocol, or major architectural boundary, skip scouting. Reopen research only when the existing approach fails a fundamental requirement, a new requirement crosses its boundaries, the decision may be obsolete, or the user explicitly asks for research.
 
 ## Search wide before searching narrow
 
